@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.blend binary
+*.mp4 binary
+*.glb binary
+web/robot.js -text -diff
+web/source.js -text
+data/routes.js -text
+assets/three-license.txt -text

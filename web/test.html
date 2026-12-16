@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辨认小车意图 · FleetSignals</title><link rel="stylesheet" href="style.css"></head>
+<body data-exp="1"><header><strong>FleetSignals <b>/ 1</b></strong><span>辨认小车意图</span><button id="quit" hidden>退出并清空</button></header>
+<main class="study">
+<section id="intro"><h1>辨认小车意图</h1>
+<p>看一秒钟的 R018 侧面片段。画面消失后选择你看到的状态，看不清可选“无法判断”。</p>
+<div class="cols"><div><h2>任务说明</h2>
+<p>四种状态分别是等你确认工单、正在让行、前车占位、准备前行。小车始终静止，前车不在画面里。</p>
+<p>部分题会关闭车身屏幕，或只显示灯带的一部分。先练习 4 题，再完成 48 题。约 6–10 分钟。</p></div>
+<div><h2>参与知情说明</h2><p>研究比较机器人信息呈现对判断的影响。仅限成年自愿者。可能出现短暂疲劳，可在题间休息，或随时退出且无需说明理由。</p>
+<p>仅记录场次代号、任务条件、选择、计时及失焦等质量标记。练习不保存。无录音录像或上传，正式记录经点击导出后交研究人员分析。导出前退出会清空本页记录，导出后请联系现场研究员。</p></div></div>
+<label class="line">研究员分配的场次号 <input id="slot" type="number" min="1" max="36" step="1" required placeholder="1–36"></label>
+<label class="line"><input type="checkbox" id="consent">我已满 18 岁，已阅读说明并有机会提问，自愿参加。</label>
+<button id="start" class="primary" disabled>进入练习</button><p id="notice" role="alert"></p></section>
+<section id="run" hidden><div class="status"><strong id="count"></strong><span id="progress"></span></div>
+<div id="gate"><h2 id="prompt"></h2><p id="feedback"></p><button id="continue" class="primary">显示题目</button></div>
+<div id="stage" hidden><div id="screen"><canvas id="robot" aria-label="小车状态片段"></canvas><div id="cover">+</div></div><div id="answers" hidden></div></div></section>
+<section id="end" hidden><h1>本次任务已完成</h1><p>谢谢参与。请交给研究员导出本机场次记录。</p><button id="download" class="primary">导出脱敏 CSV</button><p id="saved"></p></section>
+</main>
+<script src="source.js"></script><script src="code.js"></script><script src="states.js"></script><script src="robot.js"></script>
+<script src="design.js"></script><script src="study.js"></script></body></html>

@@ -1,0 +1,20 @@
+{
+  "assets/FOLD18.blend": {
+    "bytes": 463157,
+    "sha256": "0f24d5dad69e8d50f14edfb65edcc63a401431bdd6dbca3bc3d778cf7b55cff8"
+  },
+  "assets/FOLD18.glb": {
+    "bytes": 1674040,
+    "sha256": "6aed69146b5c593f7595484a48aeca84308e9f4b661ae8504e8df77bd1576dae"
+  },
+  "assets/FOLD18.mp4": {
+    "bytes": 12599694,
+    "sha256": "aec97c8dc991d35e87094c5f94b17665c659208e3803aecd884a718330e52798",
+    "seconds": 30.0
+  },
+  "assets/three-license.txt": {
+    "bytes": 1081,
+    "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  },
+  "scope": "Original design assets, legacy lighting. Use index.html for the new code."
+}

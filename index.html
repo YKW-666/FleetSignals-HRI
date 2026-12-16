@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FleetSignals · FOLD 18</title><link rel="stylesheet" href="web/style.css"></head>
+<body><header><strong>FleetSignals <b>/ HRI</b></strong><span>离线交互原型</span></header>
+<main class="home">
+<div class="title"><h1>读懂 FOLD 18</h1><p>看翻片、屏幕和灯带，分辨小车停下来的原因。</p></div>
+<div class="viewer"><section><canvas id="robot" aria-label="FOLD 18 三维侧视图"></canvas>
+<div id="strip" aria-label="灯带分段示意"></div>
+<div class="bar"><button id="play">暂停</button><input type="range" min="0" max="1499" value="0" aria-label="相位" id="phase"><output id="time">0 ms</output></div></section>
+<aside><div id="states"></div><p id="meaning"></p>
+<label>表达方式<select id="arm"><option value="B">B · 动态灯带与翻片</option><option value="A">A · 固定灯位与翻片</option></select></label>
+<label>灯带视野<select id="view"><option value="whole">完整 24 段</option><option value="middle_eight">仅见中间 8 段</option><option value="middle_hidden">遮住中间 8 段</option><option value="left_half">仅见左半</option><option value="right_half">仅见右半</option></select></label>
+<label class="line"><input type="checkbox" id="show" checked>显示车身文字和图标</label></aside></div>
+<nav><a href="web/test.html">实验 1　辨认小车意图<span>进入实验</span></a>
+<a href="web/fleet.html">实验 2　决定先帮哪台车<span>进入实验</span></a></nav>
+<footer>仿真原型 · 预览循环播放单个状态。正式实验请直接打开对应页面，避免提前学习答案。<br>Moving AI Lab · ODC-By 1.0　 /　Three.js · MIT　 /　<a href="ATTRIBUTION.md">数据与文献</a></footer>
+</main>
+<script src="web/source.js"></script><script src="web/code.js"></script><script src="web/states.js"></script>
+<script src="web/robot.js"></script><script src="web/design.js"></script><script src="web/preview.js"></script></body></html>

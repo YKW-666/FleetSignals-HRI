@@ -1,0 +1,456 @@
+{
+  "real_participants": 0,
+  "release": "local_review_only",
+  "python_bare_asserts": 0,
+  "source_digest": "cf0e6ce1014762f83ccc5ba415213d40f40414bf6ab1157d61b3b15bfae3b43d",
+  "pytest": {
+    "normal": 13,
+    "optimized": 13
+  },
+  "offline_playwright": {
+    "browser": "159.0.4402.55",
+    "offline": true,
+    "accelerated_clock": true,
+    "runs": [
+      {
+        "width": 1440,
+        "errors": [],
+        "requests": [],
+        "counts": [
+          48,
+          24
+        ],
+        "wall": {
+          "exposure": 1008,
+          "frames": 240,
+          "gap": 9.899999991059303
+        }
+      },
+      {
+        "width": 390,
+        "errors": [],
+        "requests": [],
+        "counts": [
+          48,
+          24
+        ],
+        "wall": {
+          "exposure": 1008.2000000029802,
+          "frames": 240,
+          "gap": 9.199999988079071
+        }
+      }
+    ]
+  },
+  "lighting": {
+    "priority_inputs": 32,
+    "observed": 29,
+    "step_ms": 1,
+    "cycle_ms": 1500,
+    "preemptions": 4503,
+    "timeline_frames": 68355,
+    "views": {
+      "whole": {
+        "old_pairs": 0,
+        "new_pairs": 0,
+        "min_hamming": 6
+      },
+      "left_half": {
+        "old_pairs": 0,
+        "new_pairs": 0,
+        "min_hamming": 3
+      },
+      "right_half": {
+        "old_pairs": 0,
+        "new_pairs": 0,
+        "min_hamming": 2
+      },
+      "middle_eight": {
+        "old_pairs": 2,
+        "new_pairs": 0,
+        "min_hamming": 2
+      },
+      "middle_hidden": {
+        "old_pairs": 0,
+        "new_pairs": 0,
+        "min_hamming": 4
+      },
+      "outer_eight": {
+        "old_pairs": 1,
+        "new_pairs": 0,
+        "min_hamming": 1
+      },
+      "left_quarter": {
+        "old_pairs": 3,
+        "new_pairs": 0,
+        "min_hamming": 1
+      },
+      "right_quarter": {
+        "old_pairs": 1,
+        "new_pairs": 0,
+        "min_hamming": 1
+      }
+    },
+    "cross_time": true,
+    "lit_per_frame": 6,
+    "candidates": 10368,
+    "phase_lags": [
+      0,
+      0,
+      2
+    ],
+    "sliding8_min_distance": [
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "patterns": {
+      "request": [
+        [
+          1,
+          4,
+          8,
+          15,
+          17,
+          22
+        ],
+        [
+          3,
+          4,
+          8,
+          13,
+          17,
+          20
+        ],
+        [
+          4,
+          5,
+          8,
+          11,
+          17,
+          18
+        ],
+        [
+          4,
+          7,
+          8,
+          9,
+          16,
+          17
+        ]
+      ],
+      "yield": [
+        [
+          0,
+          7,
+          9,
+          12,
+          16,
+          23
+        ],
+        [
+          0,
+          5,
+          11,
+          12,
+          18,
+          23
+        ],
+        [
+          0,
+          3,
+          12,
+          13,
+          20,
+          23
+        ],
+        [
+          0,
+          1,
+          12,
+          15,
+          22,
+          23
+        ]
+      ],
+      "blocked": [
+        [
+          5,
+          6,
+          9,
+          14,
+          18,
+          21
+        ]
+      ],
+      "ready": [
+        [
+          1,
+          2,
+          9,
+          10,
+          16,
+          19
+        ],
+        [
+          2,
+          3,
+          9,
+          10,
+          16,
+          19
+        ],
+        [
+          2,
+          5,
+          9,
+          10,
+          16,
+          19
+        ],
+        [
+          2,
+          7,
+          10,
+          11,
+          16,
+          19
+        ],
+        [
+          2,
+          7,
+          10,
+          13,
+          16,
+          19
+        ],
+        [
+          2,
+          7,
+          10,
+          15,
+          18,
+          19
+        ],
+        [
+          2,
+          7,
+          10,
+          15,
+          19,
+          20
+        ],
+        [
+          2,
+          7,
+          10,
+          15,
+          19,
+          22
+        ]
+      ]
+    }
+  },
+  "fleet": {
+    "seed": 181216,
+    "counts": {
+      "win": 165,
+      "loss": 93,
+      "tie": 222
+    },
+    "branches": 1440,
+    "items": 24,
+    "edges": [
+      1,
+      2,
+      1,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      1,
+      1,
+      1,
+      3,
+      3,
+      2,
+      1,
+      2,
+      3
+    ],
+    "strata": 12,
+    "practice": 2,
+    "wrong_advice_per_arm": 6,
+    "gap_threshold": 40
+  },
+  "assets": {
+    "assets/FOLD18.blend": {
+      "bytes": 514302,
+      "sha256": "8d1f18080a5bff67decaeccef8af2166579aa0d9fe78cd95d1bd88f07b31aed8"
+    },
+    "assets/FOLD18.glb": {
+      "bytes": 1674040,
+      "sha256": "6aed69146b5c593f7595484a48aeca84308e9f4b661ae8504e8df77bd1576dae"
+    },
+    "assets/FOLD18.mp4": {
+      "bytes": 12599694,
+      "sha256": "aec97c8dc991d35e87094c5f94b17665c659208e3803aecd884a718330e52798",
+      "seconds": 30.0
+    },
+    "assets/three-license.txt": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "scope": "Original design assets, legacy lighting. Use index.html for the new code."
+  },
+  "allocation": {
+    "slots": 36,
+    "full_balance_n": [
+      24,
+      36
+    ],
+    "formal_per_person": [
+      48,
+      24
+    ],
+    "practice_per_person": [
+      4,
+      2
+    ]
+  },
+  "synthetic_slots": 36,
+  "synthetic": {
+    "1": {
+      "rows": 1728,
+      "unflagged": 1649,
+      "flags": {
+        "blur": 30,
+        "overrun": 51,
+        "low_fps": 0,
+        "timeout": 0
+      },
+      "paired_n": {
+        "all": {
+          "Blocked as ready": 36,
+          "Decision ms": 36
+        },
+        "clean": {
+          "Blocked as ready": 34,
+          "Decision ms": 36
+        }
+      }
+    },
+    "2": {
+      "rows": 864,
+      "unflagged": 854,
+      "flags": {
+        "blur": 10,
+        "overrun": 0,
+        "low_fps": 0,
+        "timeout": 0
+      },
+      "paired_n": {
+        "all": {
+          "Wrong advice uptake": 36,
+          "Any wrong uptake": 36,
+          "Decision ms": 36
+        },
+        "clean": {
+          "Wrong advice uptake": 36,
+          "Any wrong uptake": 31,
+          "Decision ms": 36
+        }
+      }
+    }
+  },
+  "power_assumptions": {
+    "source": "planning assumptions",
+    "real_participants": 0,
+    "alpha": 0.05,
+    "target": 0.8,
+    "paired_normal_shift_sd": 0.5,
+    "p10": 0.25,
+    "p01": 0.05,
+    "reps": 10000,
+    "seed": 1812,
+    "max_mc_se": 0.005,
+    "first_grid_n": {
+      "wilcoxon": 36,
+      "mcnemar": 64
+    },
+    "grid": [
+      {
+        "n": 24,
+        "wilcoxon": 0.6415,
+        "mcnemar": 0.283468421099075
+      },
+      {
+        "n": 28,
+        "wilcoxon": 0.6919,
+        "mcnemar": 0.3652031269897898
+      },
+      {
+        "n": 32,
+        "wilcoxon": 0.7647,
+        "mcnemar": 0.43923690688542183
+      },
+      {
+        "n": 36,
+        "wilcoxon": 0.8106,
+        "mcnemar": 0.5061851113304571
+      }
+    ]
+  },
+  "review": [
+    "verification.json",
+    "scripts/optimize.py",
+    "web/design.js",
+    "scripts/analyze.py"
+  ],
+  "public_copy": {
+    "source_digest": "b0256176066ef448f8b7afe46a551b2bca5e88c0ffdfa5803b9541f09ed7df6b",
+    "assets": {
+      "assets/FOLD18.blend": {
+        "bytes": 463157,
+        "sha256": "0f24d5dad69e8d50f14edfb65edcc63a401431bdd6dbca3bc3d778cf7b55cff8"
+      },
+      "assets/FOLD18.glb": {
+        "bytes": 1674040,
+        "sha256": "6aed69146b5c593f7595484a48aeca84308e9f4b661ae8504e8df77bd1576dae"
+      },
+      "assets/FOLD18.mp4": {
+        "bytes": 12599694,
+        "sha256": "aec97c8dc991d35e87094c5f94b17665c659208e3803aecd884a718330e52798",
+        "seconds": 30.0
+      },
+      "assets/three-license.txt": {
+        "bytes": 1081,
+        "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      },
+      "scope": "Original design assets, legacy lighting. Use index.html for the new code."
+    },
+    "changes": "Removed a local directory from Blender metadata and resolved the Edge path at runtime. The original checks above describe the accepted local snapshot."
+  }
+}

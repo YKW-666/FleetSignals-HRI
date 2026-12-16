@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>决定先帮哪台车 · FleetSignals</title><link rel="stylesheet" href="style.css"></head>
+<body data-exp="2"><header><strong>FleetSignals <b>/ 2</b></strong><span>决定先帮哪台车</span><button id="quit" hidden>退出并清空</button></header>
+<main class="study">
+<section id="intro"><h1>决定先帮哪台车</h1>
+<p>三台车依次发出请求，你在第 18 拍开始处理。请尽量减少所有车辆到达终点的总延误。</p>
+<div class="cols"><div><h2>任务说明</h2>
+<p>每单用 8 拍，选完第一台，余下按请求先后处理。一台车晚到一拍，代价为一车拍。</p>
+<p>箭头从阻塞者指向等待者。彩色格表示车，深色格表示货架。AI 根据未来 16 拍的进度建议首单，可能出错。练习 2 题，正式 24 题，约 8–15 分钟。</p></div>
+<div><h2>参与知情说明</h2><p>研究比较机器人信息呈现对判断的影响。仅限成年自愿者。可能出现短暂疲劳，可在题间休息，或随时退出且无需说明理由。</p>
+<p>仅记录场次代号、任务条件、选择、计时及失焦等质量标记。练习不保存。无录音录像或上传，正式记录经点击导出后交研究人员分析。导出前退出会清空本页记录，导出后请联系现场研究员。</p></div></div>
+<label class="line">研究员分配的场次号 <input id="slot" type="number" min="1" max="36" step="1" required placeholder="1–36"></label>
+<label class="line"><input type="checkbox" id="consent">我已满 18 岁，已阅读说明并有机会提问，自愿参加。</label>
+<button id="start" class="primary" disabled>进入练习</button><p id="notice" role="alert"></p></section>
+<section id="run" hidden><div class="status"><strong id="count"></strong><span id="progress"></span></div>
+<div id="gate"><h2 id="prompt"></h2><p id="feedback"></p><button id="continue" class="primary">显示题目</button></div>
+<div id="stage" hidden><h2>先处理哪台车？</h2><p id="hint"></p><p>箭头表示谁挡住了谁，余下按请求顺序处理。</p><div class="options" id="options"></div></div></section>
+<section id="end" hidden><h1>本次任务已完成</h1><p>谢谢参与。请交给研究员导出本机场次记录。</p><button id="download" class="primary">导出脱敏 CSV</button><p id="saved"></p></section>
+</main>
+<script src="bank.js"></script>
+<script src="design.js"></script><script src="study.js"></script></body></html>
